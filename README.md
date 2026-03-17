@@ -3,7 +3,14 @@
 
 **Prompt Genius** is a production-grade single-page application designed to bridge the gap between "bad" prompts and high-performance AI outputs. Built for prompt engineers and AI enthusiasts, it uses advanced **Meta-Prompting** techniques to refine, benchmark, and score prompts using the Claude Sonnet 4.6 engine.
 
-![App Screenshot](./public/screenshot.png)
+
+## 📸 App Preview & Results
+![Main UI](./public/screenshot.png)
+
+### Optimization Examples
+| Original vs Optimized | Scoring & Metrics |
+| :---: | :---: |
+| ![Result 1](./public/result1.png) | ![Result 2](./public/result2.png) |
 
 ## ✨ Key Features
 
