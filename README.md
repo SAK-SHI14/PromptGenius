@@ -56,5 +56,3 @@ Don't have an API key? No problem. Toggle **Simulation Mode** in the sidebar to 
 ## 📜 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
----
-Built with ❤️ by [SAK-SHI](https://github.com/SAK-SHI14)
